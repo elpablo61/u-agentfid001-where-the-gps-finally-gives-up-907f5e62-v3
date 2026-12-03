@@ -1,3 +1,7 @@
+// Entry contract: this script writes exactly one file, entry.txt,
+// containing a single one-liner (no trailing newline) into
+// MAKEFUN_OUTPUT_DIR (default /output). The line itself is fixed;
+// this header only documents what the program promises to do.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
